@@ -7,7 +7,7 @@ import urllib.parse
 import io
 from scrapy import signals
 from scrapy.linkextractors import LinkExtractor
-from scrapy.spidermiddlewares import offsite
+from scrapy.downloadermiddlewares import offsite
 from scrapy.spiders import CrawlSpider, Rule
 import scrapy.core.downloader.handlers.http
 from pypdf import PdfReader

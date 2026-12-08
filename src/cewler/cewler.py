@@ -84,7 +84,7 @@ class Cewler:
             offsite_class = f"{spider_package}spider.OnlyExactSameDomainSpiderMiddleware"
 
         middleware_settings = {
-            "scrapy.spidermiddlewares.offsite.OffsiteMiddleware": None,
+            "scrapy.downloadermiddlewares.offsite.OffsiteMiddleware": None,
             offsite_class: 1337
         }
 
